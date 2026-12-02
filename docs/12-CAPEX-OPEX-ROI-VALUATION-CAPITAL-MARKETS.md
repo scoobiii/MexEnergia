@@ -188,3 +188,96 @@ A public offer/listing requires specialist Brazilian securities counsel, indepen
 - Market evidence and legal rules are time-sensitive; the board pack must retain source date and version.
 
 **Status summary:** portfolio structure = PROPOSED; capital split = MANAGEMENT HYPOTHESIS; numeric CAPEX = UNVERIFIED; numeric OPEX = UNVERIFIED; ROI/IRR = NOT CALCULATED; subsidiary valuations = NOT ESTABLISHED; OTC/B3 eligibility = NOT ASSESSED; investor commitments = NONE VERIFIED.
+
+
+## 14. MEX ecosystem investment agreement and smart-contract control framework
+
+### 14.1 Correct baseline: distinguish ownership, voting control and economic allocation
+
+For a new operating subsidiary incorporated by MEX, the **proposed target cap table at fully diluted basis** is:
+- MEX Energia (or designated wholly controlled investment subsidiary): **90%**.
+- Founding/operating team and/or strategic entrant: **10%**, subject to vesting, milestones, leaver provisions and IP assignment.
+- Employee option pool, convertibles and future financing: must be included in the fully diluted calculation; if introduced, the 90/10 target must be recalculated or expressly protected by agreed anti-dilution / pre-emption terms. No promise of permanent 90% ownership can be made without defining future dilution rules.
+
+This 90/10 is a **governance and negotiation policy**, not a universal legal “correct number”. It is not automatically the right allocation where the entrant contributes substantial cash, patents, manufacturing assets, licences, customer contracts or assumes liabilities. Each contribution requires independent valuation and negotiation. The 90/10 split is for the subsidiary's equity, not a 90% fee on capital raised and not the allocation of the parent company's own shares.
+
+### 14.2 If the startup invests in MEX Energia itself
+
+If the entrant subscribes for shares in the parent MEX Energia, it becomes a shareholder of the parent and dilutes all existing parent shareholders. It does **not** automatically become a 90% owner of an ecosystem subsidiary. The post-money ownership is determined by the negotiated pre-money valuation and subscription amount:
+
+`Investor ownership = new cash investment / (pre-money equity value + new cash investment)`
+
+Example only: pre-money equity value R$ 9 million and new investment R$ 1 million gives 10% post-money ownership, before transaction costs and other dilution. To obtain 90% post-money ownership on the same simple basis, the new investor would need to invest nine times the pre-money equity value, absent other consideration or special rights. This is not the proposed default for MEX.
+
+### 14.3 Contribution-based allocation and dilution formula
+
+For every entrant, create a valuation memo that separately values:
+1. Cash paid-in (bank-confirmed).
+2. Tangible assets transferred (title, liens, condition and independent appraisal).
+3. IP/licences (chain of title, scope, territory, exclusivity, term and freedom to operate).
+4. Customer contracts/backlog (executability, assignability, credit quality and cancellation).
+5. Team/services (vesting over time; not treated as paid-in capital unless legally structured).
+6. Liabilities, guarantees, working capital and contingent obligations assumed.
+
+A negotiated post-money cap table must be approved by the board and shareholders. Formula for a cash subscription is investor shares = subscription amount / subscription price per share; subscription price is based on agreed pre-money equity value divided by fully diluted pre-money shares. Non-cash contributions require a legally valid contribution/transfer route and valuation; do not mint shares merely from a smart-contract oracle.
+
+### 14.4 Legal document stack — Brazil
+
+1. Shareholders' agreement (Acordo de Acionistas): control, voting, board nomination, reserved matters, transfer restrictions, ROFR/ROFO, tag/drag, deadlock, confidentiality, non-compete where enforceable, exit, dispute resolution and specific performance.
+2. Articles of association / bylaws and corporate resolutions: share classes, capital, governance, powers and approvals.
+3. Subscription/investment agreement: amount, instrument, valuation, closing conditions, representations, warranties, indemnities, use of proceeds and remedies.
+4. IP assignment/licence and technology transfer agreements.
+5. Services, manufacturing, distribution, supply and SLA agreements between MEX, subsidiary and ecosystem partners.
+6. Vesting / incentive plan, with good-leaver/bad-leaver, milestones and tax/labour review.
+7. Data room, beneficial-owner register, conflict disclosures and related-party transaction policy.
+
+For an S.A., the shareholding and control arrangements must be reflected through the legally required corporate records and filings. The Brazilian Corporations Law art. 118 addresses shareholders' agreements on share purchase/sale, pre-emption, voting and control; agreements are observed by the company when filed at its headquarters, with the statutory rules on enforceability and annotation. For an LTDA, use a tailored quotaholders' agreement and amendments to the articles, with counsel confirming enforceability and registry steps.
+
+### 14.5 Smart contract — what it does and does not do
+
+The smart contract is a **workflow and evidence automation layer**, not the legal share register and not a substitute for corporate acts, regulated custody/book-entry infrastructure, CVM requirements or legal advice.
+
+Permitted design functions:
+- Record signed investment commitment hash, version, parties' wallet identities and off-chain legal document references.
+- Escrow or milestone-release funds only through a regulated/legally approved payment and custody arrangement.
+- Require multi-signature approval (MEX finance + subsidiary director + independent control/technical approver) for each tranche.
+- Verify objective milestone evidence references: purchase order, invoice, delivery, FAT/SAT report, inspection, acceptance certificate and VUC evidence hash.
+- Maintain immutable event log for capital received, allocations, releases, refunds, defaults and amendments.
+- Generate a reconciliation statement between on-chain events, bank statements, general ledger, share register and board resolutions.
+- Pause releases on dispute, sanctions/AML alert, missing evidence, budget overrun or failed acceptance.
+- Apply vesting schedules to contractual incentive rights only after legal review and corporate approval.
+
+Prohibited assumptions:
+- A token transfer alone does not necessarily transfer legal ownership of Brazilian company shares.
+- A smart contract cannot independently approve a share issue, amend bylaws, waive statutory rights or replace the company's share register/depositary.
+- Do not publicly offer investment tokens or promise returns without securities-law classification and required CVM/foreign regulatory compliance.
+- Do not use an unaudited oracle or AI agent as sole authority to release capital or certify industrial acceptance.
+
+### 14.6 Capital release policy — 90/10 at holding level
+
+The previously proposed 90/10 rule applies to **gross cash raised for a defined project**, only if disclosed in the offer/contract and approved:
+- 90% maximum project allocation, ring-fenced by subsidiary/SPE and released in approved tranches.
+- Up to 10% parent programme/corporate allocation, itemized by actual budget and deliverable.
+- Any unused balance remains cash restricted to the project or is returned/reallocated only under the financing documents and investor approval.
+- Related-party charges must be arm's-length, documented and not duplicated in supplier prices or subsidiary overhead.
+- No automatic 10% commission or guaranteed holding profit.
+
+This is separate from the 90% MEX equity ownership target in a subsidiary. The two ratios must never be combined in one contract clause or represented as the same economic right.
+
+### 14.7 Control rights and minority protection
+
+MEX control should be implemented through a coherent combination of share ownership, voting rights, board appointment rights and reserved matters, not only a percentage label. The minority must retain statutory rights and agreed information, audit, pre-emption and exit protections. Define reserved matters precisely: new shares, debt above limits, asset/IP sale, related-party contracts, annual budget, dividends, material litigation, change of business, insolvency and disposal of the company.
+
+### 14.8 Required annexes for each new venture
+
+- Annex A — cap table, fully diluted and post-money, before/after each financing round.
+- Annex B — contribution and independent valuation schedule.
+- Annex C — milestone-based use-of-proceeds budget and cash waterfall.
+- Annex D — RACI, board composition and reserved matters.
+- Annex E — IP, data, software and manufacturing rights.
+- Annex F — vesting and incentive schedule.
+- Annex G — smart-contract specification, threat model, audit and emergency pause.
+- Annex H — financial, tax, accounting, AML/KYC, sanctions and securities-law opinions.
+- Annex I — VUC evidence index and monthly investor reporting.
+
+**Decision status:** 90% MEX / 10% entrant = PROPOSED DEFAULT FOR NEW MEX-CONTROLLED SUBSIDIARIES; not universal and not yet approved by shareholders/counsel. Parent-level investment dilution = calculated per transaction using pre-money/post-money valuation. Smart-contract implementation = NOT AUTHORIZED until legal design, custody/payment route, security audit and corporate documents are approved.
