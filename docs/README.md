@@ -20,7 +20,7 @@ This repository is the controlled working dossier for the MEX Energia programme.
 | 06 | [Commercial and financial model](06-COMMERCIAL-FINANCIAL-MODEL.md) | Revenue model, CAPEX/OPEX model structure and sensitivities | No validated inputs |
 | 07 | [Requirements and acceptance](07-REQUIREMENTS-ACCEPTANCE.md) | Traceability, acceptance evidence and release criteria | Baseline template |
 | 08 | [Assumptions and dependencies](08-ASSUMPTIONS-DEPENDENCIES.md) | Fact/assumption/unknown register | Initial |
-| [Implementation plan](MEX-ENERGIA-IMPLEMENTATION-PLAN.md) | Technical workstreams and deliverables | Draft |
+| [Implementation plan](MEX-ENERGIA-IMPLEMENTATION-PLAN.md) | Technical workstreams and deliverables | Draft |\n| [Engineering demonstrators: turbine, TIAC, chiller and DataIX](11-ENGINEERING-DEMONSTRATORS-TIAC-CHILLER-DATAIX.md) | URS, climate test chamber, TIAC industrialization, absorption chiller and standards/benchmark programme | Draft / Unverified |
 | [Architecture map](architecture/mex-dataix-cloud.mmd) | Programme mind map | Draft |
 | [PR registry](../integration/roadmap/pr-registry.yaml) | Planned versus actual PR status | Planning baseline |
 
