@@ -252,3 +252,39 @@ O programa só poderá ser declarado pronto para investimento quando:
 - O comitê humano emitir decisão formal Go / Hold / No-Go.
 
 **Status final deste documento: DRAFT / UNVERIFIED. Não é projeto executivo liberado para construção, fabricação, conexão ou operação.**
+
+
+---
+
+## 10. Dossiê executivo, governança e controle documental
+
+Esta especificação técnica é subordinada ao índice executivo `docs/README.md`. A estrutura documental adota práticas de apresentação e governança comuns em consultoria de gestão (estilo executivo), sem representar documento produzido, aprovado ou endossado pela PwC.
+
+Documentos controlados:
+- `docs/00-EXECUTIVE-CHARTER.md` — mandato, escopo, resultados e gates.
+- `docs/01-BUSINESS-CASE.md` — tese estratégica, mercado, alternativas e disciplina de capital.
+- `docs/02-GOVERNANCE-OPERATING-MODEL.md` — fóruns, RACI, direitos de decisão e change control.
+- `docs/03-DELIVERY-ASSURANCE.md` — workstreams, sprints, DoR/DoD, QA e stage gates.
+- `docs/04-RISK-REGISTER.md` — riscos, controles, responsáveis e escalonamento.
+- `docs/05-PIT-DUE-DILIGENCE.md` — aderência dos laboratórios, perguntas e diligência Nexus.
+- `docs/06-COMMERCIAL-FINANCIAL-MODEL.md` — estrutura de receita, CAPEX/OPEX e sensibilidades.
+- `docs/07-REQUIREMENTS-ACCEPTANCE.md` — rastreabilidade e evidência de aceitação.
+- `docs/08-ASSUMPTIONS-DEPENDENCIES.md` — fatos, hipóteses, desconhecidos e dependências.
+- `docs/09-DELIVERABLE-REGISTER.md` — registro mestre dos entregáveis.
+- `docs/10-DECISION-AND-CHANGE-LOG.md` — decisões e mudanças propostas.
+
+### 10.1 Regras de status
+
+- `PASS`: critério verificado por evidência identificável e revisada.
+- `FAIL`: critério não atendido por evidência.
+- `UNVERIFIED`: evidência ausente, insuficiente ou não revisada.
+- `WAIVED`: exceção aprovada por autoridade nomeada, com justificativa e validade.
+- `PLANNED` não significa iniciado; `IN_PROGRESS` não significa aceito; PR planejado não é PR aberto.
+
+### 10.2 Correção de planejamento
+
+O registro contém sete ciclos nomeados S0 a S6 (sete sprints/work packages de programa), e não seis. Os 18 itens MEX-001 a MEX-018 permanecem planejados; apenas PRs efetivamente encontrados no GitHub podem ser reportados como abertos ou concluídos. O PR #1 é o PR guarda-chuva desta documentação e não substitui os PRs executáveis de implementação.
+
+### 10.3 Critério de liberação
+
+Nenhuma compra de escala, fabricação, energização, alteração de sistema de combustível, operação industrial ou declaração de conformidade será autorizada apenas com base nesta documentação. Aplicam-se os gates, revisões independentes, evidências de ensaio e aprovações humanas definidas no charter e no modelo de governança.
