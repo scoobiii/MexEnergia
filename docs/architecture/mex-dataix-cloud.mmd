@@ -1,0 +1,38 @@
+%% GOS3
+%% Responsável: MEX Energia | Versão: 0.4.0-draft | Data: 2026-12-02
+%% Status: DRAFT — mapa de trabalho, não aprovação de engenharia
+flowchart TD
+  MEX["MEX ENERGIA"]
+  MEX --> DIX["DataIX Cloud — Tier X (marca interna)"]
+  MEX --> ENG["Engenharia IA verificável"]
+  MEX --> DEMO["Demonstradores industriais"]
+  MEX --> PIT["PIT SJC / Nexus"]
+  MEX --> FRONT["Data Cloud Mobile Óptico"]
+  DIX --> P0["Fase 0: projeto CAD/CAE/CAM"]
+  P0 --> ELEC["Energia AC/DC • 800 VDC • UPS • BESS"]
+  P0 --> COOL["Liquid cooling • TIAC • absorção"]
+  P0 --> COMPUTE["GPU/HPC • storage • rede • billing"]
+  ENG --> P1["Fase 1: VUC + ParametrIX + HIX + OIX + TURBIX"]
+  P1 --> PROOF["Contratos • proveniência • hashes • assinaturas"]
+  DEMO --> P2["Fase 2: turbina a etanol / AERO CONCEPTS"]
+  DEMO --> P3["Fase 3: chiller de absorção / Broad Brasil"]
+  DEMO --> P4["Fase 4: cluster IA / liquid cooling"]
+  PIT --> P5["Fase 5: laboratórios • cluster • Business Plan"]
+  P5 --> LSC["LSC: CFD/FEA / cluster"]
+  P5 --> CDM["CDM: manufatura CNC"]
+  P5 --> EMC["EMI/EMC: compatibilidade"]
+  P5 --> LEL["LEL/IPT: materiais e protótipos"]
+  P5 --> SITE["Sites SJC e Mauá: utilidades a confirmar"]
+  FRONT --> PHOTON["Fotônica integrada"]
+  FRONT --> OPTICAL["Computação óptica"]
+  FRONT --> QUANTUM["Pesquisa quântica fotônica"]
+  FRONT --> MOBILE["Sistemas móveis de alto desempenho"]
+  P0 --> G0{"G0 requisitos"}
+  P1 --> G1{"G1 integração"}
+  P2 --> G2{"G2 revisão fabricante"}
+  P3 --> G3{"G3 revisão fornecedor"}
+  P4 --> G4{"G4 FAT/SAT"}
+  P5 --> G5{"G5 decisão investimento"}
+  G0 --> G1 --> G2 --> G3 --> G4 --> G5
+  classDef draft fill:#fff4cc,stroke:#8a6d1d,color:#222
+  class G0,G1,G2,G3,G4,G5 draft
