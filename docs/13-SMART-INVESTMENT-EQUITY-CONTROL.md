@@ -7,15 +7,16 @@
 
 ## 1. Executive answer — what is the correct percentage?
 
-**Do not use 90% as the universal equity-control percentage.** Preserve the distinction:
+**Use 90% MEX / 10% founders-team as the proposed target cap table for a MEX-funded controlled spin-out/startup vertical, not as a universal rule for every ecosystem partner.** Preserve the distinction:
 
 - **90% of net investment proceeds** is the proposed project-capital allocation policy (the project pool), not equity ownership.
 - **Up to 10% of proceeds** is a proposed parent-company budget ceiling for disclosed corporate development, integration and programme management; it is not an automatic fee, commission or profit.
 - **51% + one voting share** is the simple majority-control reference point when all shares carry equal voting rights and the denominator is the entire voting share capital. It is not a universal legal guarantee: bylaws, share classes, vetoes, quorums, shareholder agreements and applicable law can alter practical control.
-- **Recommended negotiation target:** MEX Energia Holding (or its designated controlled vehicle) should normally hold **60%–67% of voting rights** in a strategic operating subsidiary where it funds, integrates and bears group-level execution risk. The exact percentage is negotiated from valuation, capital contributions, IP, guarantees, reserved matters and partner contribution. This is a policy target, not a legal minimum.
+- **Recommended target for a MEX-created or MEX-funded controlled startup:** MEX Energia Holding (or its designated controlled vehicle) targets **90% of economic equity and voting rights**, with **10% reserved for founders/team** subject to vesting, milestones and leaver rules. This is a proposed negotiating baseline, not an automatic entitlement or legal rule. The percentage must be supported by independent valuation, documented IP contributions, cash/assets invested and founder services.
+- **Alternative for external strategic startups/JVs:** negotiate 51%–67% or minority positions where the founders/industrial partner contribute substantial pre-existing IP, customers, assets or capital. A 90% acquisition is appropriate only if price and rights are agreed and the seller/partner retains adequate contractual protections.
 - **90% ownership** is appropriate only where MEX intentionally acquires near-total economic ownership and the founders/partner retain a small minority; it is not the default for an ecosystem startup because it may impair founder incentives, partner participation and future financing.
 
-For a subsidiary with a single class of equal voting shares, 60%–67% provides a governance buffer above simple majority. It does not remove minority rights or statutory approval requirements. For strategic JVs, 51/49 may be more appropriate, with reserved matters and deadlock mechanisms documented.
+For a subsidiary with a single class of equal voting shares, 90% provides clear majority control but does not remove minority rights or statutory approval requirements. For strategic JVs, 51/49 or 50/50 may be more appropriate, with reserved matters and deadlock mechanisms documented.
 
 ## 2. Corporate structure
 
@@ -63,8 +64,8 @@ Every financing must include a fully diluted cap table before and after closing,
 
 | Case | Starting governance target | Conditions |
 |---|---:|---|
-| Wholly funded MEX spin-out / internal product | 67% MEX voting rights | MEX funds core CAPEX, owns/controls IP and carries integration risk; founders receive meaningful vesting equity |
-| External startup joining ecosystem | 51%–60% MEX voting rights only if MEX is the lead investor/operator | Independent valuation, founder retention, performance milestones and minority protections |
+| Wholly funded MEX spin-out / internal product | **90% MEX / 10% founders-team** | MEX funds core CAPEX, owns/controls core IP and carries integration risk; founder/team 10% vests against milestones and continued service |
+| External startup joining ecosystem | **Case-by-case: 51%–90%** | 90% only for a priced acquisition or MEX-funded spin-out; 51%–67% or minority for strategic partners with material pre-existing contributions |
 | Strategic industrial JV | 50/50 or 51/49 | Reserved matters, board composition, deadlock process and exit rights |
 | Minority strategic investment | 10%–30% | No control claim; contractual commercial/IP rights and information rights |
 | Acquisition / near-wholly-owned subsidiary | 90%–100% | Purchase price/valuation, warranties, earn-out, founder retention and minority treatment documented |
@@ -187,6 +188,6 @@ Failure states: hold funds, stop further releases, notify board/investors, prese
 
 ## 12. Decision requested
 
-Approve **51% + one voting share as the minimum simple-majority reference**, with **60%–67% as the preferred negotiating band** for MEX-controlled strategic subsidiaries where MEX is the lead funder/operator. Retain **90%/10% only as the separate capital-use policy hypothesis**. Any exception requires a board paper explaining valuation, dilution, control, minority protections, strategic contribution and exit consequences.
+Approve **90% MEX / 10% founders-team as the target cap table for MEX-funded controlled spin-outs**, with vesting and milestone conditions. For pre-existing external startups/JVs, negotiate 51%–90% or a minority stake according to valuation and partner contribution. Keep the 90% project-capital allocation / up-to-10% parent budget as a separate cash-use policy; it is not equity. Any exception requires a board paper explaining valuation, dilution, control, minority protections, strategic contribution and exit consequences.
 
 **Status:** proposed policy only; no startup investment, equity percentage, valuation, smart contract deployment, token issuance or legal control transfer has been executed.
