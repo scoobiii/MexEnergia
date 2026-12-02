@@ -24,6 +24,7 @@ This repository is the controlled working dossier for the MEX Energia programme.
 | 10 | [Decision and change log](10-DECISION-AND-CHANGE-LOG.md) | Decisions and change control | Initial |
 | 11 | [Engineering demonstrators: turbine, TIAC, chiller and DataIX](11-ENGINEERING-DEMONSTRATORS-TIAC-CHILLER-DATAIX.md) | URS, climate test chamber, TIAC industrialization, absorption chiller and standards/benchmark programme | Draft / Unverified |
 | 12 | [CAPEX, OPEX, ROI, valuation and capital markets](12-CAPEX-OPEX-ROI-VALUATION-CAPITAL-MARKETS.md) | Capital allocation, unit economics, valuation methods, investor funnel, OTC Markets and B3 readiness | Draft / financial inputs unverified |
+| 13 | [Smart investment, equity control and dilution](13-SMART-INVESTMENT-EQUITY-CONTROL.md) | Startup entry, 90/10 capital policy, control thresholds, cap table, smart-contract controls and Big Four assurance | Draft / legal review required |
 | [Implementation plan](MEX-ENERGIA-IMPLEMENTATION-PLAN.md) | Technical workstreams and deliverables | Draft |
 | [Architecture map](architecture/mex-dataix-cloud.mmd) | Programme mind map | Draft |
 | [PR registry](../integration/roadmap/pr-registry.yaml) | Planned versus actual PR status | Planning baseline |
