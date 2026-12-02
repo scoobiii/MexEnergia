@@ -6,7 +6,7 @@
 schema_version: "1.0"
 project: "MEX Energia"
 product: "DataIX Cloud"
-release: "0.4.0-draft"
+release: "1.0.0-draft"
 status: "DRAFT"
 rules:
   evidence_states: [PASS, FAIL, UNVERIFIED, WAIVED]
@@ -163,3 +163,32 @@ planned_prs:
     sprint: S6
     status: planned
     dependencies: [MEX-017]
+
+documentation:
+  index: docs/README.md
+  executive_charter: docs/00-EXECUTIVE-CHARTER.md
+  business_case: docs/01-BUSINESS-CASE.md
+  governance: docs/02-GOVERNANCE-OPERATING-MODEL.md
+  delivery_assurance: docs/03-DELIVERY-ASSURANCE.md
+  risk_register: docs/04-RISK-REGISTER.md
+  pit_due_diligence: docs/05-PIT-DUE-DILIGENCE.md
+  commercial_financial_model: docs/06-COMMERCIAL-FINANCIAL-MODEL.md
+  requirements_acceptance: docs/07-REQUIREMENTS-ACCEPTANCE.md
+  assumptions_dependencies: docs/08-ASSUMPTIONS-DEPENDENCIES.md
+  deliverable_register: docs/09-DELIVERABLE-REGISTER.md
+  decision_change_log: docs/10-DECISION-AND-CHANGE-LOG.md
+  implementation_plan: docs/MEX-ENERGIA-IMPLEMENTATION-PLAN.md
+  architecture_map: docs/architecture/mex-dataix-cloud.mmd
+programme_control:
+  sprint_count: 7
+  planned_implementation_pr_count: 18
+  planned_prs_are_not_open_prs: true
+  umbrella_documentation_pr:
+    number: 1
+    url: https://github.com/scoobiii/MexEnergia/pull/1
+    state_at_document_update: open
+    draft: true
+  evidence_policy:
+    statuses: [PASS, FAIL, UNVERIFIED, WAIVED]
+    acceptance_requires_evidence_and_human_approval: true
+    coverage_is_not_physical_validation: true
