@@ -1,0 +1,194 @@
+# GOS3
+# Responsável: MEX Energia — Product/Program Management (owner a designar)
+# Artefato: integration/roadmap/pr-registry.yaml
+# Versão: 0.4.0-draft | Data: 2026-12-02 | Status: DRAFT
+# Fonte de verdade: GitHub PRs para estado real; este registry para plano e dependências.
+schema_version: "1.0"
+project: "MEX Energia"
+product: "DataIX Cloud"
+release: "1.0.0-draft"
+status: "DRAFT"
+rules:
+  evidence_states: [PASS, FAIL, UNVERIFIED, WAIVED]
+  planned_pr_is_not_open_pr: true
+  human_approval_required_for:
+    - safety_critical_engineering
+    - manufacturing_release
+    - electrical_commissioning
+    - turbine_fuel_system_changes
+    - thermal_pressure_system_changes
+    - production_operations
+  ai_may:
+    - generate_design_candidates
+    - execute_approved_simulations
+    - prepare_cad_cae_cam_artifacts
+    - run_automated_checks
+    - compile_evidence
+  ai_may_not:
+    - self_approve_engineering
+    - bypass_interlocks
+    - certify_physical_equipment
+    - release_manufacturing_or_operations
+architecture:
+  dataix_cloud:
+    scope: [data_center, gpu_hpc, storage, network, energy, cooling, bess, ems]
+    tier_label: "Tier X is an internal product/design label, not an Uptime Institute tier"
+    dc_bus: "800 VDC target under engineering evaluation; no OCP conformity claim without evidence"
+  engineering:
+    VUC: "independent provenance and evidence verifier"
+    ParametrIX: "CAD/CAE/CAM engineering platform"
+    HIX: "agent and workflow orchestration"
+    OIX: "optical instrumentation interoperability"
+    TURBIX: "turbomachinery engineering workstream"
+  sites: [Sao_Jose_dos_Campos_SP, Maua_SP]
+sprints:
+  - id: S0
+    name: "DataIX Cloud requirements and digital design"
+    planned_prs: [MEX-001, MEX-002, MEX-003]
+    exit: "PRD, system boundary, CAD/CAE/CAM architecture, energy and thermal balances, risk register"
+  - id: S1
+    name: "VUC / ParametrIX / HIX / OIX / TURBIX integration"
+    planned_prs: [MEX-004, MEX-005, MEX-006]
+    exit: "versioned contracts, adapters, workflow, evidence verification, integration tests"
+  - id: S2
+    name: "Ethanol turbine engineering"
+    planned_prs: [MEX-007, MEX-008]
+    partner: "AERO CONCEPTS"
+    exit: "vendor data pack, CAD/CAE/CAM dossier, risk review, manufacturer disposition"
+  - id: S3
+    name: "Absorption chiller engineering"
+    planned_prs: [MEX-009, MEX-010]
+    partner: "Broad Brasil"
+    exit: "thermal balance, chiller selection, CAD/CAE/CAM dossier, supplier review"
+  - id: S4
+    name: "AI cluster and liquid cooling"
+    planned_prs: [MEX-011, MEX-012, MEX-013]
+    exit: "rack design, electrical and cooling design, FAT/SAT, measured workload and thermal baseline"
+  - id: S5
+    name: "PIT SJC integration and business plan"
+    planned_prs: [MEX-014, MEX-015, MEX-016]
+    exit: "PIT engagement, lab access terms, site utilities, customer evidence, 5-year business plan"
+  - id: S6
+    name: "Data Cloud Mobile Optical research"
+    planned_prs: [MEX-017, MEX-018]
+    exit: "research roadmap, TRL baseline, academic/industry partners, benchmark protocol"
+planned_prs:
+  - id: MEX-001
+    title: "PRD, requirements, system boundaries and acceptance criteria"
+    sprint: S0
+    status: planned
+    dependencies: []
+  - id: MEX-002
+    title: "DataIX Cloud architecture: energy, 800 VDC, BESS, cooling, compute and network"
+    sprint: S0
+    status: planned
+    dependencies: [MEX-001]
+  - id: MEX-003
+    title: "CAD/CAE/CAM digital engineering pack, risk analysis and TCO model"
+    sprint: S0
+    status: planned
+    dependencies: [MEX-001, MEX-002]
+  - id: MEX-004
+    title: "HIX orchestration and versioned integration contracts"
+    sprint: S1
+    status: planned
+    dependencies: [MEX-001]
+  - id: MEX-005
+    title: "VUC provenance, signatures and independent evidence verification"
+    sprint: S1
+    status: planned
+    dependencies: [MEX-004]
+  - id: MEX-006
+    title: "ParametrIX, OIX and TURBIX adapters plus engineering workflow tests"
+    sprint: S1
+    status: planned
+    dependencies: [MEX-004, MEX-005]
+  - id: MEX-007
+    title: "AERO CONCEPTS ethanol turbine input-data and interface baseline"
+    sprint: S2
+    status: planned
+    dependencies: [MEX-006]
+  - id: MEX-008
+    title: "Turbine CAD/CAE/CAM dossier, risk assessment and manufacturer review"
+    sprint: S2
+    status: planned
+    dependencies: [MEX-007]
+  - id: MEX-009
+    title: "Broad Brasil absorption chiller performance and thermal integration baseline"
+    sprint: S3
+    status: planned
+    dependencies: [MEX-002, MEX-007]
+  - id: MEX-010
+    title: "Absorption chiller CAD/CAE/CAM package and FAT/SAT plan"
+    sprint: S3
+    status: planned
+    dependencies: [MEX-009]
+  - id: MEX-011
+    title: "GPU cluster sizing, rack architecture and network/storage design"
+    sprint: S4
+    status: planned
+    dependencies: [MEX-002]
+  - id: MEX-012
+    title: "Liquid cooling, 800 VDC, UPS/BESS and protection design"
+    sprint: S4
+    status: planned
+    dependencies: [MEX-011]
+  - id: MEX-013
+    title: "Cluster integration, FAT/SAT, stress, failover and workload benchmarks"
+    sprint: S4
+    status: planned
+    dependencies: [MEX-011, MEX-012, MEX-005]
+  - id: MEX-014
+    title: "PIT SJC lab mapping, engagement and access/contract plan"
+    sprint: S5
+    status: planned
+    dependencies: [MEX-003, MEX-006]
+  - id: MEX-015
+    title: "SJC/Mauá site diligence, utility inquiries and customer discovery"
+    sprint: S5
+    status: planned
+    dependencies: [MEX-002, MEX-014]
+  - id: MEX-016
+    title: "MEX 5-year business plan, financing strategy and investment decision pack"
+    sprint: S5
+    status: planned
+    dependencies: [MEX-013, MEX-015]
+  - id: MEX-017
+    title: "Data Cloud Mobile Optical research roadmap and TRL baseline"
+    sprint: S6
+    status: planned
+    dependencies: [MEX-001, MEX-006]
+  - id: MEX-018
+    title: "Photonics/optical/quantum mobile computing benchmark and partnership plan"
+    sprint: S6
+    status: planned
+    dependencies: [MEX-017]
+
+documentation:
+  index: docs/README.md
+  executive_charter: docs/00-EXECUTIVE-CHARTER.md
+  business_case: docs/01-BUSINESS-CASE.md
+  governance: docs/02-GOVERNANCE-OPERATING-MODEL.md
+  delivery_assurance: docs/03-DELIVERY-ASSURANCE.md
+  risk_register: docs/04-RISK-REGISTER.md
+  pit_due_diligence: docs/05-PIT-DUE-DILIGENCE.md
+  commercial_financial_model: docs/06-COMMERCIAL-FINANCIAL-MODEL.md
+  requirements_acceptance: docs/07-REQUIREMENTS-ACCEPTANCE.md
+  assumptions_dependencies: docs/08-ASSUMPTIONS-DEPENDENCIES.md
+  deliverable_register: docs/09-DELIVERABLE-REGISTER.md
+  decision_change_log: docs/10-DECISION-AND-CHANGE-LOG.md
+  implementation_plan: docs/MEX-ENERGIA-IMPLEMENTATION-PLAN.md
+  architecture_map: docs/architecture/mex-dataix-cloud.mmd
+programme_control:
+  sprint_count: 7
+  planned_implementation_pr_count: 18
+  planned_prs_are_not_open_prs: true
+  umbrella_documentation_pr:
+    number: 1
+    url: https://github.com/scoobiii/MexEnergia/pull/1
+    state_at_document_update: open
+    draft: true
+  evidence_policy:
+    statuses: [PASS, FAIL, UNVERIFIED, WAIVED]
+    acceptance_requires_evidence_and_human_approval: true
+    coverage_is_not_physical_validation: true

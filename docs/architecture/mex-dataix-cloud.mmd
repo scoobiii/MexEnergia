@@ -1,0 +1,53 @@
+%% GOS3
+%% Owner: MEX Energia | Version: 1.0.0-draft | Date: 2026-12-02
+%% Status: DRAFT — programme map, not an approved engineering design
+%% Scope: strategy, product, engineering, delivery governance, investment and Frontier R&D
+flowchart TB
+  MEX["MEX ENERGIA"]
+  MEX --> DIX["DataIX Cloud — Tier X (internal MEX label)"]
+  MEX --> COMPUTE["MEX Compute — near-term commercial validation"]
+  MEX --> FRONT["MEX Frontier — long-horizon R&D"]
+  MEX --> PMO["Programme governance / PMO"]
+
+  DIX --> P0["S0: product requirements and system boundaries"]
+  P0 --> ARCH["Architecture: compute • network • storage • security"]
+  P0 --> POWER["Energy: AC/DC • 800 VDC study • UPS • BESS • EMS"]
+  P0 --> THERMAL["Thermal: liquid cooling • heat rejection • recovery"]
+  P0 --> CAD["CAD / CAE / CAM • BIM • BOM • FMEA"]
+
+  MEX --> ENG["AI-assisted engineering platform"]
+  ENG --> HIX["HIX — agent/workflow orchestration"]
+  ENG --> VUC["VUC — independent evidence/provenance verification"]
+  ENG --> PARAM["ParametrIX — CAD/CAE/CAM engineering"]
+  ENG --> OIX["OIX — optical instrumentation interoperability"]
+  ENG --> TURBIX["TURBIX — turbomachinery engineering"]
+  HIX --> WORKFLOW["Requirement → design → simulation → review → evidence"]
+  WORKFLOW --> HUMAN["Human engineering authority / safety approval"]
+  VUC --> PROOF["Source • timestamp • hash • version • signature • result"]
+
+  DIX --> DEMOS["Industrial and compute demonstrators"]
+  DEMOS --> T["S2: ethanol turbine / AERO CONCEPTS — data and review pending"]
+  DEMOS --> C["S3: absorption chiller / Broad Brasil — data and review pending"]
+  DEMOS --> GPU["S4: GPU cluster • racks • liquid cooling • FAT/SAT"]
+
+  MEX --> PIT["S5: PIT SJC / Nexus — prospective engagement"]
+  PIT --> LSC["LSC: simulation / reported cluster"]
+  PIT --> CDM["CDM: CNC manufacturing / metrology"]
+  PIT --> EMC["EMI/EMC: electromagnetic tests"]
+  PIT --> LEL["LEL/IPT: materials / prototypes"]
+  PIT --> SITE["SJC / Mauá site and utilities — diligence pending"]
+
+  PMO --> DOCS["Executive charter • business case • RACI • RAID"]
+  PMO --> DELIVERY["Sprints • PR registry • deliverable register"]
+  PMO --> GATES["G0 requirements → G1 architecture → G2 engineering"]
+  GATES --> G3["G3 prototype release → G4 FAT/SAT"]
+  G3 --> G5["G5 site and commercial case → G6 investment decision"]
+
+  COMPUTE --> REV["GPU/HPC • inference • engineering compute • managed capacity"]
+  FRONT --> PHOTON["Integrated photonics"]
+  FRONT --> OPTICAL["Optical computing"]
+  FRONT --> QUANTUM["Photonic quantum research"]
+  FRONT --> MOBILE["Mobile high-performance computing"]
+
+  classDef draft fill:#fff4cc,stroke:#8a6d1d,color:#222
+  class GATES,G3,G5 draft
