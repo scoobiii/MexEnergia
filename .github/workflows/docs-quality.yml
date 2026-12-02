@@ -1,0 +1,32 @@
+name: Documentation quality
+
+on:
+  pull_request:
+    paths:
+      - "docs/**"
+      - "integration/roadmap/pr-registry.yaml"
+      - "scripts/validate_docs.py"
+      - ".github/workflows/docs-quality.yml"
+  push:
+    branches: [main]
+    paths:
+      - "docs/**"
+      - "integration/roadmap/pr-registry.yaml"
+      - "scripts/validate_docs.py"
+      - ".github/workflows/docs-quality.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  docs-quality:
+    name: docs-quality
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Validate documentation headers and local links
+        run: python3 scripts/validate_docs.py
+      - name: Validate roadmap YAML syntax
+        run: |
+          ruby -e 'require "yaml"; YAML.safe_load(File.read("integration/roadmap/pr-registry.yaml"), aliases: false); puts "PASS: roadmap YAML syntax"'
